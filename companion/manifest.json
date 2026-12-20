@@ -1,0 +1,21 @@
+{
+	"$schema": "../node_modules/@companion-surface/base/assets/manifest.schema.json",
+	"type": "surface",
+	"id": "evertz-cp1000e",
+	"name": "Evertz CP-1000E",
+	"shortname": "cp1000e",
+	"description": "Use an Evertz CP-1000E router control panel as a 16 key surface",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/mattlamb99/companion-surface-evertz-cp1000e.git",
+	"bugs": "https://github.com/mattlamb99/companion-surface-evertz-cp1000e/issues",
+	"maintainers": [{ "name": "mattlamb99", "github": "mattlamb99" }],
+	"runtime": {
+		"type": "node22",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../dist/main.js"
+	},
+	"keywords": ["evertz", "quartz", "cp-1000e", "router panel"],
+	"products": ["Evertz CP-1000E"],
+	"usbIds": []
+}

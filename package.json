@@ -1,0 +1,24 @@
+{
+	"name": "companion-surface-evertz-cp1000e",
+	"version": "0.1.2",
+	"private": true,
+	"license": "MIT",
+	"type": "module",
+	"main": "dist/main.js",
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"test": "npm run build && node --test \"test/*.test.mjs\"",
+		"package": "npm run build && companion-surface-build"
+	},
+	"engines": {
+		"node": "^22.18"
+	},
+	"dependencies": {
+		"@companion-surface/base": "~1.4.1"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"@types/node": "^22.20.8",
+		"typescript": "~5.9.0"
+	}
+}
