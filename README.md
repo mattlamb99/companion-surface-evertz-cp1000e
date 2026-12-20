@@ -6,18 +6,19 @@ The panel's firmware and saved configuration are left alone. The module only sen
 
 Tested on one CP-1000E. Other CP series panels have not been tried.
 
+## Install
+
+1. Download the `.tgz` file from the [latest release](https://github.com/mattlamb99/companion-surface-evertz-cp1000e/releases/latest).
+2. In Companion, open **Modules**, choose **Import module package** and pick the file.
+3. Open **Surfaces**, choose **Show Settings**, then **Add Surface Integration**, and add **Evertz CP-1000E**.
+
 ## Setup
 
 1. Give the computer running Companion an address in the same subnet as the panel.
-2. In Companion, add a remote surface of type **Evertz CP-1000E** and enter the panel's IP address.
+2. In Companion, open **Surfaces > Remote**, add an **evertz-cp1000e** connection and enter the panel's IP address.
+3. Choose whether the keys are one row of 16 or two rows of 8. For one row, the button grid in Companion has to be wide enough for all 16 keys.
 
 The panel only talks to UDP port 2001, so nothing else on the computer can be using that port. Several panels can share it.
-
-## Install
-
-Build the package with the steps under Development, then use **Import module package** on the Modules page in Companion and choose the `.tgz` file. Add **Evertz CP-1000E** under Surfaces, then follow the setup steps above.
-
-For one row of 16 keys, the button grid in Companion has to be wide enough for all of them.
 
 ## What the panel can show
 
@@ -36,6 +37,6 @@ npm test
 npm run package
 ```
 
-The tests use a simulated panel, so no hardware is needed. To try a build, set the developer modules path in Companion's launcher to the folder containing this one.
+`npm run package` builds the `.tgz` file. The tests use a simulated panel, so no hardware is needed. To try a build, set the developer modules path in Companion's launcher to the folder containing this one.
 
 Not affiliated with or endorsed by Evertz.
